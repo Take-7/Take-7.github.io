@@ -1,3 +1,4 @@
++SBT Novelas   +SBT Novelas
 +SBT Show do Milhão   +SBT Show do Milhão
 a-feiticeira   a-feiticeira
 A&E HD   A&E HD
@@ -104,7 +105,6 @@ GE   GE
 GE TV HD   GE TV HD
 Globo News HD   Globo News HD
 Globo SP_local   Globo SP_local
-globo-internacional   globo-internacional
 GLOBONEWS   GLOBONEWS
 Globoplay Novelas   Globoplay Novelas
 Gloob HD   Gloob HD

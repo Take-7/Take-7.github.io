@@ -1,3 +1,4 @@
++SBT Kids   +SBT Kids
 +SBT Show do Milhão   +SBT Show do Milhão
 a-feiticeira   a-feiticeira
 A&E HD   A&E HD
@@ -102,6 +103,7 @@ Futura HD   Futura HD
 FUTURA HD   FUTURA HD
 GE   GE
 GE TV HD   GE TV HD
+ge-tv-extra   ge-tv-extra
 Globo News HD   Globo News HD
 Globo SP_local   Globo SP_local
 GLOBONEWS   GLOBONEWS
@@ -259,11 +261,8 @@ Premiere 4   Premiere 4
 Premiere 5   Premiere 5
 Premiere 6   Premiere 6
 Premiere 7   Premiere 7
-Premiere 8   Premiere 8
 Premiere 9   Premiere 9
 PREMIERE CLUBES HD   PREMIERE CLUBES HD
-premiere-4   premiere-4
-premiere-7   premiere-7
 Prime Box Brazil HD   Prime Box Brazil HD
 pronto-socorro-historias-de-emergencia   pronto-socorro-historias-de-emergencia
 RAI   RAI

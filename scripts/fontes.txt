@@ -1,4 +1,3 @@
-+SBT Kids   +SBT Kids
 +SBT Show do Milhão   +SBT Show do Milhão
 a-feiticeira   a-feiticeira
 A&E HD   A&E HD
@@ -103,7 +102,6 @@ Futura HD   Futura HD
 FUTURA HD   FUTURA HD
 GE   GE
 GE TV HD   GE TV HD
-ge-tv-extra   ge-tv-extra
 Globo News HD   Globo News HD
 Globo SP_local   Globo SP_local
 GLOBONEWS   GLOBONEWS

@@ -61,7 +61,6 @@ cocorico   cocorico
 Combate   Combate
 Combate HD   Combate HD
 COMBATE HD   COMBATE HD
-combate-2   combate-2
 comedy-central-pluto-tv-ptv1   comedy-central-pluto-tv-ptv1
 csi-miami-ptv4   csi-miami-ptv4
 Curta!   Curta!

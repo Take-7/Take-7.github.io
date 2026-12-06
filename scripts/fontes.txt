@@ -61,6 +61,7 @@ cocorico   cocorico
 Combate   Combate
 Combate HD   Combate HD
 COMBATE HD   COMBATE HD
+combate-2   combate-2
 comedy-central-pluto-tv-ptv1   comedy-central-pluto-tv-ptv1
 csi-miami-ptv4   csi-miami-ptv4
 Curta!   Curta!
@@ -104,6 +105,7 @@ GE   GE
 GE TV HD   GE TV HD
 Globo News HD   Globo News HD
 Globo SP_local   Globo SP_local
+globo-internacional   globo-internacional
 GLOBONEWS   GLOBONEWS
 Globoplay Novelas   Globoplay Novelas
 Gloob HD   Gloob HD

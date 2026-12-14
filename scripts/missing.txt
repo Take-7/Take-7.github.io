@@ -25,6 +25,7 @@ Canal 11 (PT)
 Canal Goat
 Canal Goat 2
 Canal Goat 3
+Canal UOL
 Cazé TV
 Cazé TV 2
 Cazé TV 3
@@ -154,6 +155,7 @@ Sport TV 3 (PT)
 Sport TV 4 (PT)
 Sport TV 5 (PT)
 Sport TV 6 (PT)
+SporTV 4
 Surf Now TV (EN)
 Tennis Channel
 Toon Goggles

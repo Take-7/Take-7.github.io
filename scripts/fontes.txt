@@ -1,3 +1,5 @@
++SBT Kids   +SBT Kids
++SBT Novelas   +SBT Novelas
 +SBT Show do Milhão   +SBT Show do Milhão
 a-feiticeira   a-feiticeira
 A&E HD   A&E HD
@@ -40,6 +42,7 @@ Canal do Criador   Canal do Criador
 Canal Educacao   Canal Educacao
 Canal Rural   Canal Rural
 Canal Teste 2   Canal Teste 2
+Canal UOL   Canal UOL
 CANAL UOL   CANAL UOL
 CANÇÃO NOVA HD   CANÇÃO NOVA HD
 Cartoon HD   Cartoon HD

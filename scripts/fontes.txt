@@ -16,6 +16,7 @@ AXN HD   AXN HD
 baby-shark-tv-ptv2   baby-shark-tv-ptv2
 babyfirst-ptv1   babyfirst-ptv1
 BAND HD   BAND HD
+Band SP_local   Band SP_local
 Bandnews   Bandnews
 Bandsports HD   Bandsports HD
 BBC World   BBC World
@@ -285,6 +286,8 @@ rookie-blue-ptv1   rookie-blue-ptv1
 runtime   runtime
 Sabor & Arte   Sabor & Arte
 salon-line   salon-line
+SBT   SBT
+SBT News   SBT News
 SBT NEWS HD   SBT NEWS HD
 SBT São Paulo   SBT São Paulo
 sft-combat   sft-combat

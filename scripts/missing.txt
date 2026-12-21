@@ -21,6 +21,7 @@ Band MG
 Band PA
 Band PB
 Band PE
+Band SP
 Canal 11 (PT)
 Canal Goat
 Canal Goat 2
@@ -139,7 +140,9 @@ Red Bull TV
 Rede Minas
 Rede Super
 RunTime
+SBT
 SBT Kids
+SBT News
 SBT Novelas
 SBT PI
 SBT Raiz

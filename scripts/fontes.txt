@@ -24,6 +24,7 @@ BBC WORLD NEWS   BBC WORLD NEWS
 bet-pluto-tv-ptv1   bet-pluto-tv-ptv1
 beyblade-ptv1   beyblade-ptv1
 billiard-tv   billiard-tv
+bis   bis
 BIS HD   BIS HD
 Bloomberg HD   Bloomberg HD
 BM&C   BM&C
@@ -45,6 +46,8 @@ Canal Rural   Canal Rural
 Canal Teste 2   Canal Teste 2
 Canal UOL   Canal UOL
 CANAL UOL   CANAL UOL
+canal-brasil   canal-brasil
+canal-off   canal-off
 CANÇÃO NOVA HD   CANÇÃO NOVA HD
 Cartoon HD   Cartoon HD
 Cartoonito   Cartoonito
@@ -62,6 +65,7 @@ CNN Money   CNN Money
 CNNi   CNNi
 CNT HD   CNT HD
 cocorico   cocorico
+combate   combate
 Combate   Combate
 Combate HD   Combate HD
 COMBATE HD   COMBATE HD
@@ -102,19 +106,26 @@ FONTE TV   FONTE TV
 Food Network HD   Food Network HD
 Fox News   Fox News
 FRANCE 24 HD   FRANCE 24 HD
+futura   futura
 Futura HD   Futura HD
 FUTURA HD   FUTURA HD
 GE   GE
 GE TV HD   GE TV HD
+ge-tv   ge-tv
 ge-tv-extra   ge-tv-extra
 Globo News HD   Globo News HD
 Globo SP_local   Globo SP_local
+globonews   globonews
 GLOBONEWS   GLOBONEWS
 Globoplay Novelas   Globoplay Novelas
+globoplay-novelas   globoplay-novelas
+gloob   gloob
 Gloob HD   Gloob HD
 GLOOB HD   GLOOB HD
+gloobinho   gloobinho
 Gloobinho HD   Gloobinho HD
 GLOOBINHO HD   GLOOBINHO HD
+gnt   gnt
 GNT HD   GNT HD
 hardcore-pawn   hardcore-pawn
 HBO Family HD   HBO Family HD
@@ -149,11 +160,13 @@ MARKKET HD   MARKKET HD
 masterchef-brasil-profissionais   masterchef-brasil-profissionais
 masterchef-ptv1   masterchef-ptv1
 mavtv-brasil   mavtv-brasil
+megapix   megapix
 Megapix HD   Megapix HD
 MEGAPIX HD   MEGAPIX HD
 MEZZO HD   MEZZO HD
 misterios-sem-solucao   misterios-sem-solucao
 Modo Viagem   Modo Viagem
+modo-viagem   modo-viagem
 moranguinho   moranguinho
 mtv-are-you-the-one-ptv1   mtv-are-you-the-one-ptv1
 mtv-biggest-pop-ptv2   mtv-biggest-pop-ptv2
@@ -170,6 +183,7 @@ mtv-reality   mtv-reality
 mtv-ridiculousness-ptv2   mtv-ridiculousness-ptv2
 mtv-rocks-ptv1   mtv-rocks-ptv1
 mtv-shore-ptv1   mtv-shore-ptv1
+multishow   multishow
 Multishow   Multishow
 MULTISHOW HD   MULTISHOW HD
 Music Box Brazil   Music Box Brazil
@@ -258,6 +272,7 @@ pokemon-ptv2   pokemon-ptv2
 Polishop   Polishop
 popeye-ptv1   popeye-ptv1
 Premiere    Premiere
+premiere   premiere
 Premiere 2   Premiere 2
 Premiere 3   Premiere 3
 Premiere 4   Premiere 4
@@ -306,11 +321,14 @@ sportv 2   sportv 2
 SPORTV 2   SPORTV 2
 sportv 3   sportv 3
 SPORTV 3   SPORTV 3
+sportv-2   sportv-2
+sportv-3   sportv-3
 SportyNet   SportyNet
 SportyNet +   SportyNet +
 SportyNet + 1   SportyNet + 1
 Studio Universal   Studio Universal
 STUDIO UNIVERSAL HD   STUDIO UNIVERSAL HD
+studio-universal   studio-universal
 super-onze   super-onze
 tastemade-ptv2   tastemade-ptv2
 TBC   TBC
@@ -327,6 +345,12 @@ Telecine Pipoca HD   Telecine Pipoca HD
 TELECINE PREMIUM   TELECINE PREMIUM
 TELECINE TOUCH   TELECINE TOUCH
 Telecine Touch HD   Telecine Touch HD
+telecine-action   telecine-action
+telecine-cult   telecine-cult
+telecine-fun   telecine-fun
+telecine-pipoca   telecine-pipoca
+telecine-premium   telecine-premium
+telecine-touch   telecine-touch
 teletubbies   teletubbies
 TESTE 10   TESTE 10
 TESTE 9   TESTE 9
@@ -357,11 +381,13 @@ TV5 MONDE   TV5 MONDE
 TV5Monde   TV5Monde
 TVE   TVE
 TVE INTERNATIONAL   TVE INTERNATIONAL
+universal   universal
 Universal Premiere   Universal Premiere
 Universal Reality   Universal Reality
 Universal TV HD   Universal TV HD
 UNIVERSAL TV HD   UNIVERSAL TV HD
 UOL   UOL
+usa   usa
 USA   USA
 USA HD   USA HD
 Warner HD   Warner HD

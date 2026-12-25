@@ -25,11 +25,13 @@ Band SP
 Bis
 Canal 11 (PT)
 Canal Brasil
+Canal E!
 Canal Goat
 Canal Goat 2
 Canal Goat 3
 Canal Off
 Canal UOL
+Cancao Nova
 Cazé TV
 Cazé TV 2
 Cazé TV 3
@@ -59,6 +61,7 @@ Disney+ 6
 Disney+ 7
 Disney+ 8
 Dream Sex (XXX)
+DreamWorks
 DSports (ES)
 DSports 2 (ES)
 Eurosport
@@ -93,6 +96,7 @@ Gloob
 Gloobinho
 GNT
 Gospel Cartoon
+HBO Plus
 Hilton Channel
 Jenny Live (XXX)
 Lacrosse TV
@@ -140,6 +144,7 @@ PENTHOUSE (XXX)
 PlayBoy TV (XXX)
 Porto Canal (PT)
 Premiere 1
+Premiere 8
 Prime Video
 Prime Video 2
 Prime Video 3
@@ -152,8 +157,12 @@ Record PB
 Record RN
 Record RO
 Red Bull TV
+Rede Brasil
 Rede Minas
+Rede Século 21
 Rede Super
+RedeTV
+Rede Vida
 RunTime
 SBT
 SBT Kids
@@ -166,6 +175,8 @@ SescTV
 Sexprive (XXX)
 sextreme (XXX)
 Sexy Hot (XXX)
+Sony Movies
+Sony One
 Spark Tv Luz e Amor
 Sportitalia (IT)
 Sport TV +
@@ -175,6 +186,7 @@ Sport TV 3 (PT)
 Sport TV 4 (PT)
 Sport TV 5 (PT)
 Sport TV 6 (PT)
+SporTV
 SporTV 2
 SporTV 3
 SporTV 4
@@ -187,10 +199,13 @@ Telecine Pipoca
 Telecine Premium
 Telecine Touch
 Tennis Channel
+Terraviva
+Tooncast
 Toon Goggles
 TV Alego
 TV ALMG
 TV Escola
+TV Evangelizar
 TV KIDMAIS
 TV Maanaim
 TyC Sports (ES)
@@ -199,6 +214,7 @@ Universal TV
 USA
 Venus (XXX)
 Win Sports
+XSports
 XTREME TV
 24H - 5-Minute Crafts
 24H - Chapolin

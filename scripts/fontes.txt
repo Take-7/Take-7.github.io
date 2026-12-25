@@ -48,6 +48,7 @@ Canal UOL   Canal UOL
 CANAL UOL   CANAL UOL
 canal-brasil   canal-brasil
 canal-off   canal-off
+Canção Nova   Canção Nova
 CANÇÃO NOVA HD   CANÇÃO NOVA HD
 Cartoon HD   Cartoon HD
 Cartoonito   Cartoonito
@@ -88,10 +89,12 @@ Dog TV   Dog TV
 DOG TV HD   DOG TV HD
 dog-whisperer-ptv1   dog-whisperer-ptv1
 dpa-fast   dpa-fast
+Dreamworks   Dreamworks
 dumdum   dumdum
 DW   DW
 DW-TV   DW-TV
 E!   E!
+E! HD   E! HD
 estado-paranormal   estado-paranormal
 Eurochannel   Eurochannel
 EUROCHANNEL HD   EUROCHANNEL HD
@@ -131,6 +134,7 @@ hardcore-pawn   hardcore-pawn
 HBO Family HD   HBO Family HD
 HBO HD   HBO HD
 HBO Mundi HD   HBO Mundi HD
+HBO Plus HD   HBO Plus HD
 HBO Pop HD   HBO Pop HD
 HBO Signature HD   HBO Signature HD
 HBO Xtreme HD   HBO Xtreme HD
@@ -279,6 +283,7 @@ Premiere 4   Premiere 4
 Premiere 5   Premiere 5
 Premiere 6   Premiere 6
 Premiere 7   Premiere 7
+Premiere 8   Premiere 8
 Premiere 9   Premiere 9
 PREMIERE CLUBES HD   PREMIERE CLUBES HD
 Prime Box Brazil HD   Prime Box Brazil HD
@@ -292,9 +297,13 @@ real-madrid   real-madrid
 receitas-fast   receitas-fast
 Record News   Record News
 Record SP_local   Record SP_local
+Rede Brasil HD   Rede Brasil HD
+Rede Século 21   Rede Século 21
 REDE TV! São Paulo   REDE TV! São Paulo
 Rede TV! SP_local   Rede TV! SP_local
 REDE VIDA   REDE VIDA
+Rede Vida HD   Rede Vida HD
+RedeTV! HD   RedeTV! HD
 relic-hunter-ptv1   relic-hunter-ptv1
 RIT   RIT
 rookie-blue-ptv1   rookie-blue-ptv1
@@ -309,6 +318,8 @@ sft-combat   sft-combat
 SIC Internacional   SIC Internacional
 SIC INTERNACIONAL   SIC INTERNACIONAL
 smithsonian-channel   smithsonian-channel
+Sony HD   Sony HD
+SONY Movies   SONY Movies
 sony-one-shark-tank-brasil   sony-one-shark-tank-brasil
 south-park-colecao-cartman   south-park-colecao-cartman
 south-park-colecao-kenny   south-park-colecao-kenny
@@ -316,6 +327,7 @@ south-park-colecao-kyle   south-park-colecao-kyle
 south-park-colecao-stan   south-park-colecao-stan
 south-park-ptv1   south-park-ptv1
 Space HD   Space HD
+sportv   sportv
 SPORTV   SPORTV
 sportv 2   sportv 2
 SPORTV 2   SPORTV 2
@@ -352,6 +364,7 @@ telecine-pipoca   telecine-pipoca
 telecine-premium   telecine-premium
 telecine-touch   telecine-touch
 teletubbies   teletubbies
+Terra Viva   Terra Viva
 TESTE 10   TESTE 10
 TESTE 9   TESTE 9
 the-pet-collective-ptv1   the-pet-collective-ptv1
@@ -364,6 +377,7 @@ TNT   TNT
 TNT Novelas   TNT Novelas
 TNT Séries   TNT Séries
 tokusato-ptv1   tokusato-ptv1
+Tooncast   Tooncast
 Trace Brasil   Trace Brasil
 Travel & Food and Drinks HD   Travel & Food and Drinks HD
 Travel Box Brazil HD   Travel Box Brazil HD
@@ -372,6 +386,7 @@ turma-da-monica   turma-da-monica
 TV Aparecida HD   TV Aparecida HD
 TV Brasil HD   TV Brasil HD
 TV Cultura SP_local   TV Cultura SP_local
+TV Evangelizar   TV Evangelizar
 TV Justica   TV Justica
 TV RÁ Tim Bum   TV RÁ Tim Bum
 TV Senado   TV Senado
@@ -394,6 +409,7 @@ Warner HD   Warner HD
 Woohoo   Woohoo
 world-poker-tour-ptv1   world-poker-tour-ptv1
 X Sports_local   X Sports_local
+Xsports   Xsports
 Xsports HD   Xsports HD
 yu-gi-oh-ptv2   yu-gi-oh-ptv2
 z-nation-ptv1   z-nation-ptv1

@@ -21,22 +21,16 @@ Band MG
 Band PA
 Band PB
 Band PE
-Band SP
-Bis
 Canal 11 (PT)
-Canal Brasil
 Canal Goat
 Canal Goat 2
 Canal Goat 3
-Canal Off
-Canal UOL
 Cazé TV
 Cazé TV 2
 Cazé TV 3
 Cazé TV 4
 Cazé TV 5
 CNN Portugal (PT)
-Combate
 Com Brasil TV
 Cuaima (ES)
 Cultura FM
@@ -75,9 +69,7 @@ FloHockey
 Fox Sports 1
 Fox Sports 2
 FTF Sports (EN)
-Futura
 Geekdot
-GeTV
 Globo AL
 Globo AM
 Globo BA
@@ -85,13 +77,8 @@ Globo DF
 Globo GO
 Globo MG
 Globo MS
-Globo News
-Globoplay Novelas
 Globo RJ
 Globo RS
-Gloob
-Gloobinho
-GNT
 Gospel Cartoon
 Hilton Channel
 Jenny Live (XXX)
@@ -104,7 +91,6 @@ Max 4
 Max 5
 Max 6
 Max 7
-Megapix
 Miami TV
 MiamiTV DJ (ES)
 MiamiTV Events (ES)
@@ -119,11 +105,9 @@ MiamiTV Mistery (ES)
 MiamiTV Models (ES)
 MiamiTV Music (ES)
 MLB
-Modo Viagem
 Motorvision
 MovieSphere
 MTV
-Multishow
 MyTime Movie Network
 NBA League Pass 1
 NBA League Pass 2
@@ -139,7 +123,6 @@ N Sports 3
 PENTHOUSE (XXX)
 PlayBoy TV (XXX)
 Porto Canal (PT)
-Premiere 1
 Prime Video
 Prime Video 2
 Prime Video 3
@@ -155,10 +138,6 @@ Red Bull TV
 Rede Minas
 Rede Super
 RunTime
-SBT
-SBT Kids
-SBT News
-SBT Novelas
 SBT PI
 SBT Raiz
 Séries Classic
@@ -175,17 +154,8 @@ Sport TV 3 (PT)
 Sport TV 4 (PT)
 Sport TV 5 (PT)
 Sport TV 6 (PT)
-SporTV 2
-SporTV 3
 SporTV 4
-Studio Universal
 Surf Now TV (EN)
-Telecine Action
-Telecine Cult
-Telecine Fun
-Telecine Pipoca
-Telecine Premium
-Telecine Touch
 Tennis Channel
 Toon Goggles
 TV Alego
@@ -195,8 +165,6 @@ TV KIDMAIS
 TV Maanaim
 TyC Sports (ES)
 UFC Fight Pass
-Universal TV
-USA
 Venus (XXX)
 Win Sports
 XTREME TV
